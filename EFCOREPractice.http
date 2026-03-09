@@ -1,0 +1,6 @@
+@EFCOREPractice_HostAddress = http://localhost:5151
+
+GET {{EFCOREPractice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

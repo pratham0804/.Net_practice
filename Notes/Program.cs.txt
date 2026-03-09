@@ -1,0 +1,29 @@
+Why do we need to register things in program.cs , then directly creating objects ?
+
+ans : 1. Tight coupling , one change will fuck the codebase
+      2.  the most important ,, there is often requirement  of creating only one instance of a particular class , that  will persist entire session , or there is     	requirement for a instance per request , or one instance for a user (which is dbcontext) ,,,,, ,,,, that comes under scope management , addscope , addtransient , and  addsingleton ,,,,,,,, these can be done using those buildservices ,,,,, helps to define scope of any object ........
+
+
+3.(builder.Services) 
+a.Stores services
+
+b.Knows how to create them
+
+c. Automatically injects them when needed
+
+Dependency injection bohot smooth kar deta hai... 
+
+
+What Happens Internally
+
+When you write:
+
+builder.Services.AddScoped<IStudentService, StudentService>();
+
+You are telling the container:
+
+
+
+
+
+Whenever someone asks for IStudentService, give them StudentService.
